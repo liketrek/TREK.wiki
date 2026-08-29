@@ -81,7 +81,6 @@ systemctl restart trek
 If your Proxmox host has multiple network interfaces and you want TREK to listen on only one of them, set the `HOST` variable in `/opt/trek/server/.env`:
 
     HOST=10.0.0.72   # bind only on this LAN interface
-    PORT=3001
 
 > **Note:** `HOST` is only relevant for source-based and Proxmox installs. Do not use it in Docker or any containerised deployment.
 
