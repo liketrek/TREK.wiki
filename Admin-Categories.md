@@ -19,7 +19,7 @@ Click **New Category** (top right of the card). A dialog opens:
 
 1.  **Category name**: required. Type it into the dialog's head; **Enter** saves.
 
-2.  **Icon**: a grid of 47 curated Lucide icons (Pin, Hotel, Restaurant, Transport, Nature and so on). Click an icon to select it. The default icon is `MapPin`.
+2.  **Icon**: a grid of 54 curated Lucide icons (Pin, Hotel, Restaurant, Bus stop, Station, Airport, Parking, Nature and so on). Click an icon to select it. The default icon is `MapPin`.
 
 3.  **Color**: 12 preset swatches plus **Choose custom color** (pipette button). The default color is `#6366f1` (indigo). The 12 presets are:
 

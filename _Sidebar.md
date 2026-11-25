@@ -64,6 +64,7 @@
 ## Travel Management
 
 *   \[\[Reservations and Bookings|Reservations-and-Bookings]]
+*   \[\[Booking Mail Import|Booking-Mail-Import]]
 *   \[\[Transport: Flights, Trains, Cars|Transport-Flights-Trains-Cars]]
 *   \[\[Accommodations]]
 *   \[\[Costs|Budget-Tracking]]
@@ -142,6 +143,7 @@
 
 ## Operations
 
+*   \[\[Database: Postgres|Database-Postgres]]
 *   \[\[Demo Mode|Demo-Mode]]
 *   \[\[Encryption Key Rotation|Encryption-Key-Rotation]]
 *   \[\[Internal Network Access|Internal-Network-Access]]
